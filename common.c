@@ -76,3 +76,11 @@ void open_file(const char *path, void (*callback)(const char *, Reader r)) {
   free(line);
   fclose(fp);
 }
+
+int usage_check(int argc, char **argv) {
+  if (argc == 1) {
+    printf("Usage: %s <input path>\n", argv[0]);
+    return -1;
+  }
+  return 0;
+}

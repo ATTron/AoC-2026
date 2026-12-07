@@ -24,3 +24,4 @@ item *binary_search(item *items, size_t size, const char *key);
 void increment_value(item *items, const char *key);
 void sort_items(item *items);
 void open_file(const char *path, void (*callback)(const char *, Reader r));
+int usage_check(int argc, char **argv);

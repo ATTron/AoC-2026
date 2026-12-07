@@ -75,10 +75,8 @@ void process_line(const char *line, Reader rd) {
 }
 
 int main(int argc, char **argv) {
-  if (argc == 1) {
-    printf("Usage %s <input path>\n", argv[0]);
+  if (usage_check(argc, argv) == -1)
     return -1;
-  }
 
   const char *path = argv[1];
   open_file(path, process_line);

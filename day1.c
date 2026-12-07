@@ -41,10 +41,8 @@ void print_answer(void) {
 }
 
 int main(int argc, char **argv) {
-  if (argc == 1) {
-    printf("Usage: %s <input path>\n", argv[0]);
+  if (usage_check(argc, argv) == -1)
     return -1;
-  }
 
   initialize_array(invoice_ids);
 
