@@ -1,8 +1,5 @@
 #include "common.h"
 
-#include <stdio.h>
-#include <unistd.h>
-
 #define LIMIT 1000
 
 typedef struct {
