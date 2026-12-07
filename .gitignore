@@ -1,3 +1,5 @@
 day*
 !day*.c
 input-*.txt
+compile_commands.json
+.cache/
